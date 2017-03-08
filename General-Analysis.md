@@ -7,7 +7,8 @@ Gunbird is a shot ‘em up.
 The shot ‘em up is a genre of videogames based on a control a plane, spaceship or even a person, shooting against a huge number of enemies and dodging their bullets. This games are in 2d and the most characteristic things is that are very fast games, and players need to memorize the enemies attacks to survive due to the velocity of the game. Without memorizing the enemies attacks, it’s impossible to win.
 
 The first shoot ‘em up released was Spacewar, in 1962, but the game who make this genre of videogames important was Space Invaders, released in 1978 in Japan. This game it’s known as the creator of the genre, because it was the first popular game of this type. The shoot ‘em up became very popular between the 80’s and 90’s. Nowadays, that type of game have a very reduced fanbase, but they are addicts to this genre. 
-
+![Spacewar ](http://www.gamasutra.com/db_area/images/feature/4047/0702.png)
+![Space invaders](https://i.ytimg.com/vi/axlx3o0codc/maxresdefault.jpg)
 
 There are a lot of sub-genres in the shot’em up. Gunbird it’s a vertically scrolling shooter. The special characteristic of this sub-genre it’s the position of the camera.
 Psikyo is a company specialized in this type of games. They have some similar games to gunbird, for example, Strikers 1945, another game from this company and so similar to gunbird.
