@@ -1,7 +1,7 @@
 #User Interface
 
 The first thing we see when we start Gunbird is a screen that ask the player for credits. Gunbird is an arcade game and this games always had that kind of screens. 
-In this one, we have a little video where we can see the main character,
+In this one, we have a little video where we can see the main characters,
 
 ![](https://github.com/Dtotoro27/Watermelon-Squad/blob/master/Wiki/UI/UI001.png)
 
