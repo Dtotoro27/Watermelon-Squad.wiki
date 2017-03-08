@@ -32,3 +32,15 @@ Alex Campamar Redol
 Joan Valiente Lorite
 
 [Github profile](https://github.com/JoanValiente)
+
+##Index##
+
+[General analysis](https://github.com/Dtotoro27/Watermelon-Squad/wiki/General-Analysis)
+
+[Design](https://github.com/Dtotoro27/Watermelon-Squad/wiki/Design)
+
+[UI](https://github.com/Dtotoro27/Watermelon-Squad/wiki/UI)
+
+[Audio](https://github.com/Dtotoro27/Watermelon-Squad/wiki/Audio)
+
+[Art](https://github.com/Dtotoro27/Watermelon-Squad/wiki/Art)
