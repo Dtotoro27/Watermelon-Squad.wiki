@@ -9,9 +9,9 @@ The plot of the game is about a magic mirror. This mirror is divided in 4 parts,
 
 ##Members
 
-**Management:** 
-David Nisa Espinosa 
-[Github profile](https://github.com/Dtotoro27)
+**Management:** \n
+David Nisa Espinosa\n 
+[Github profile](https://github.com/Dtotoro27)\n
 
 **Art/Design**
 David Lozano Sánchez
