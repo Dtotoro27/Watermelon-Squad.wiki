@@ -7,20 +7,28 @@ Gunbird is a shot ‘em up made in 1994 by Psikyo. The original game was release
 
 The plot of the game is about a magic mirror. This mirror is divided in 4 parts, and the full mirror gives a wish to its owner, after winning in a battle to Atler, the final boss based in Gizmo, the main character from Gremlins. You choose one character and you need to take the mirror pieces from a crew of pirates, the trump. Each character has their own plotlines and different wishes to the magic mirror.
 
-##Members
+##Members##
 
-**Management:** 
-David Nisa Espinosa/n 
+**Management:**
+ 
+David Nisa Espinosa
+
 [Github profile](https://github.com/Dtotoro27)
 
 **Art/Design**
+
 David Lozano Sánchez
+
 [Github profile](https://github.com/DavidTheMaaster)
 
 **Code**
+
 Alex Campamar Redol
+
 [Github profile](https://github.com/Acaree)
 
 **QA**
+
 Joan Valiente Lorite
+
 [Github profile](https://github.com/JoanValiente)
