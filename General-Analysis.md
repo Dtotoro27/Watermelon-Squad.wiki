@@ -9,6 +9,7 @@ The shot ‘em up is a genre of videogames based on a control a plane, spaceship
 The first shoot ‘em up released was Spacewar, in 1962, but the game who make this genre of videogames important was Space Invaders, released in 1978 in Japan. This game it’s known as the creator of the genre, because it was the first popular game of this type. The shoot ‘em up became very popular between the 80’s and 90’s. Nowadays, that type of game have a very reduced fanbase, but they are addicts to this genre. 
 
 Spacewar
+
 ![Spacewar ](http://www.gamasutra.com/db_area/images/feature/4047/0702.png)
 
 Space Invaders
