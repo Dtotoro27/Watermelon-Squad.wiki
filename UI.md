@@ -1,9 +1,22 @@
 #User Interface
 
 The first thing we see when we start Gunbird is a screen that ask the player for credits. Gunbird is an arcade game and this games always had that kind of screens. 
-In this one, we have a little video where we can see the main character, a video demo of the game, and a demo of the “score ranking” screen.
+In this one, we have a little video where we can see the main character,
 
 ![](https://github.com/Dtotoro27/Watermelon-Squad/blob/master/Wiki/UI/UI001.png)
+
+![](https://github.com/Dtotoro27/Watermelon-Squad/blob/master/Wiki/UI/UI002.png)
+
+![](https://github.com/Dtotoro27/Watermelon-Squad/blob/master/Wiki/UI/UI003.png)
+
+a video demo of the game,
+
+![](https://github.com/Dtotoro27/Watermelon-Squad/blob/master/Wiki/UI/UI004.png)
+
+and a demo of the “score ranking” screen.
+
+![](https://github.com/Dtotoro27/Watermelon-Squad/blob/master/Wiki/UI/UI004.png)
+
 
 Once we have introduced credits, we see a screen that ask the player to press start. We can also see the name of the game, the year when it was published and the name of the developer company.
 
