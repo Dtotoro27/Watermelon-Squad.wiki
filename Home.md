@@ -10,17 +10,17 @@ The plot of the game is about a magic mirror. This mirror is divided in 4 parts,
 ##Members
 
 **Management:** 
-·David Nisa Espinosa 
-·[Github profile](https://github.com/Dtotoro27)
+David Nisa Espinosa 
+[Github profile](https://github.com/Dtotoro27)
 
 **Art/Design**
-·David Lozano Sánchez
-·[Github profile](https://github.com/DavidTheMaaster)
+David Lozano Sánchez
+[Github profile](https://github.com/DavidTheMaaster)
 
 **Code**
-·Alex Campamar Redol
-·[Github profile](https://github.com/Acaree)
+Alex Campamar Redol
+[Github profile](https://github.com/Acaree)
 
 **QA**
-·Joan Valiente Lorite
-·[Github profile](https://github.com/JoanValiente)
+Joan Valiente Lorite
+[Github profile](https://github.com/JoanValiente)
