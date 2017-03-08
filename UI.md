@@ -2,7 +2,9 @@
 
 The first thing we see when we start Gunbird is a screen that ask the player for credits. Gunbird is an arcade game and this games always had that kind of screens. 
 In this one, we have a little video where we can see the main character, a video demo of the game, and a demo of the “score ranking” screen.
+
 ![](https://github.com/Dtotoro27/Watermelon-Squad/blob/master/Wiki/UI/UI001.png)
+
 Once we have introduced credits, we see a screen that ask the player to press start. We can also see the name of the game, the year when it was published and the name of the developer company.
 
 When we have done it, it shows us the player select screen, where we can see five characters and we have 9 seconds to pick one of them and press start. Each character has their own abilities and different shots.
