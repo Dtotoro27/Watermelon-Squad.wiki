@@ -34,6 +34,7 @@ Gunbird it’s a shoot ’em up developed and released by Psikyo, a Japanese vid
 
 
 The hardware of the arcade version was a Psikyo 1st generation, the habitual hardware for Psikyo games. This hardware had a Motorola 68EC020, a microprocessor of 32 bits. The machine has another microprocessor dedicated to the audio, a Zilog Z80, of 8 bits. The sound chip change in the different versions, but the more used is the Yamaha YM2151.
+The game in his original machine works at 60 fps (frames per second) and have a resolution of 320x224 pixels.
 
 ![Gunbird machine](https://www.arcade-museum.com/images/107/1074816543.jpg)
 
