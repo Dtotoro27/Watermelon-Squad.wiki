@@ -4,7 +4,7 @@
 The game explains the story of a wishing mirror what is broken in 4 parts. The first four levels represent four parts of the world where the parts of the mirror are hidden, these levels are random because the history tells that after asking for the wish, the mirror breaks again and it parts go to different random parts of the world. 
 
 	
-During this part you will fight versus the Trump squat, a group of valiant that wants to get the four parts of the mirror. They will be defeated by you in their final robot, at the last level of the ruins.	
+During this part, you will fight versus the Trump squat, a group of valiant that wants to get the four parts of the mirror. They will be defeated by you in their final robot, at the last level of the ruins.	
 After getting the four parts you go to the ruins where you can get your wish, but before do it, Alter (who makes your wish true), ask you to fight him and see if you are worthy.
 
 
@@ -44,7 +44,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	Directed shot
 
-    2 hit points
+  2 hit points
 
 	200 points
 
@@ -93,7 +93,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	unknown
 
-    400 points
+  400 points
 
 
 · Knight guardian
@@ -102,7 +102,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	unknown
 
-    33000 points
+  33000 points
 
 
 ##Sea level:
@@ -184,24 +184,24 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 	500 points
 
 
-        -Boat canon
+  -Boat canon
 
-	      600 points
-
-
-        -Boat multiple canon
-
-	      5000 points
+	 600 points
 
 
-        -Boat little canon
+  -Boat multiple canon
 
-	      3000 points
+	 5000 points
 
 
-        -Boat tower
+  -Boat little canon
 
-	      10000 points
+	 3000 points
+
+
+  -Boat tower
+
+	 10000 points
 
 
 ·Iron bird
@@ -211,9 +211,9 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 	10000 points
 
 	
-        -Wing
+  -Wing
 
-	      4000 points
+	 4000 points
 
 
 
@@ -231,7 +231,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 ·Robot
 
-        Line shot
+  Line shot
 
 	240 hit points
 
@@ -276,9 +276,9 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 ·Tank
 
-        Cone shot
+  Cone shot
 
-        unknown
+  unknown
 
 
 ·Flying canon
@@ -292,14 +292,14 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	Mobile cone shot + directed shot
 
-        unknown
+  unknown
 
 	15000 points
 
 
-        -Propeller
+  -Propeller
 
-	        3000 points
+	 3000 points
 	
 
 #Mine level
@@ -366,9 +366,9 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 ·Bronze robot
 
 
-        -Flying mines
+  -Flying mines
 
-	        5 hit points
+	 5 hit points
 
 
 
@@ -436,70 +436,70 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 ·Train 
 
 
-        -Red helicopter canon
+  -Red helicopter canon
 
-	        Directed shot
+	 Directed shot
 
-	        20 hit points
+	 20 hit points
 
-	        400 points
-
-
-        -Flying canon
-
-	        2 hit points
-
-	        200 points
+	 400 points
 
 
-        -Blue robot
+  -Flying canon
 
-	        Line shot + line shot (big bullets)
+	 2 hit points
 
-	        240 hit points
+	 200 points
 
-	        6000 points
+
+  -Blue robot
+
+	 Line shot + line shot (big bullets)
+
+	 240 hit points
+
+	 6000 points
 
 		
-        -Brown robot
+  -Brown robot
 
-	        Area shot (big bullets) + directed shot
+	 Area shot (big bullets) + directed shot
 
-	        240 hit points
+	 240 hit points
 
-	        6000 points
-
-
-        -Red robot
-
-	        Cone shot + directed shot (big bullets)
-
-	        240 hit points
-
-	        6000 points
+	 6000 points
 
 
-        -Train canon
+  -Red robot
 
-	        Directed shot
+	 Cone shot + directed shot (big bullets)
 
-	        45 hit points
+	 240 hit points
 
-	        600 points
-
-
-        -Train machine gun
-
-	        Directed shot (big bullets)
-
-	        600 points
+	 6000 points
 
 
-        -Train multiple canon
+  -Train canon
 
-	        Massive cone shot
+	 Directed shot
 
-	        1000 points
+	 45 hit points
+
+	 600 points
+
+
+  -Train machine gun
+
+	 Directed shot (big bullets)
+
+	 600 points
+
+
+  -Train multiple canon
+
+	 Massive cone shot
+
+	 1000 points
 
 
 ·Punch robot
@@ -511,22 +511,22 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 	10000 points
 
 	
-        -Flying canon
+  -Flying canon
 
-	        Directed shot
+	 Directed shot
 
-	        2 hit points
+	 2 hit points
 
-	        200 points
+	 200 points
 
 
-        -Arm
+  -Arm
 
-	        Area shot (big bullets)
+	 Area shot (big bullets)
 
-	        130 hit points
+	 130 hit points
 
-	        2000 points
+	 2000 points
 
 
 
@@ -592,15 +592,15 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	-Propeller
 
-	        1000 points
+	 1000 points
 
 
 
 	-Big bombs
 
-	        Cone shot
+	 Cone shot
 
-	        Area shot
+	 Area shot
 
 
 
@@ -610,9 +610,9 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	-Head 1	
 
-                Directed shot (big bullet) + cone shot
+  Directed shot (big bullet) + cone shot
 
-	        10000 points
+	 10000 points
 
 
 
@@ -634,7 +634,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 ·Box
 
-        5 hit points		
+  5 hit points		
 
 	500 points
 
@@ -714,7 +714,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 ·Dragon canons
 
-        Directed shot
+  Directed shot
 
 	5 hit points
 
@@ -844,7 +844,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 		10000 points
 
 
-                ·Dynamite
+  ·Dynamite
 
 			Area shot
 
@@ -917,10 +917,10 @@ Bombs charges – 2000 points
 
 #Gameplay
 
-The gameplay is basically shoot without stop and dodge all enemy shoots. In the game you can get some power ups that make your bullets stronger, so you do more damage; every character also has a special shot, that does a lot more damage and blocks enemy bullets. 
-There are one boss at the end of each level what you have to defeat to pass to the next stage. If after forty seconds you have not kill the boss, it will scape, letting you to pass the level, but you won’t get any point. So you can pass all levels without killing any enemy or boss (excepting the final stage)
+The main point of this game is shooting to the enemy and try to kill them while at the same time you trie to dodge the enemy projectiles. In the game you can get power ups that improve your bullets up to five times, so you do more damage; every character also has a special shot, that does a lot more damage and blocks enemy bullets. 
+There is one boss at the end of each level that you have to defeat to pass to the next stage. If after forty seconds you haven't killed the boss, it will scape, letting you to pass the level, but you won’t get any point. So you can pass all levels without killing any enemy or boss (excepting the final stage)
 The objective of the game is to aim the highest score and defeat the final boss. The game has two endings for each character.
-But when you finish all the game in a low difficult it restarts another time from level one,  until you defeat the final boss in extreme mode. The difficulty of the game is progressive, increasing in every level.
+But when you finish all the game in a low difficult it restarts another time from level one, until you defeat the final boss in extreme mode. The difficulty of the game is progressive, increasing in every level.
 
 
 #Controls
@@ -935,11 +935,11 @@ But when you finish all the game in a low difficult it restarts another time fro
 	-Player 1:
 		·key arrows to move
 		·ctrl key to normal shoot
-                ·hold ctrl key, to use charged shoot
+  ·hold ctrl key, to use charged shoot
 		·alt key to use bombs
 
 	-Player 2:
 		·r,f,d,g to move
 		·key a to shot
-                ·hold a key, to use charged shoot
+  ·hold a key, to use charged shoot
 		·key d, to use bombs
