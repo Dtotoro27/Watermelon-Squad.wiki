@@ -1,7 +1,5 @@
 #Audio
 At the link below you will find all music, sound effects and voices in ogg and wav format.
-
-
 All the files have a number at the begginig. Here is a list of what is every file: 
 
 ##Music
