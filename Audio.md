@@ -4,7 +4,7 @@ All the files have a number at the begginig. Here is a list of what is every fil
 
 ##Music
 
-1*001:Music of character selection.
+1 * 001:Music of character selection.
 
 -002:Stage clear music.
 
