@@ -44,3 +44,107 @@ All the files have a number at the begginig. Here is a list of what is every fil
 
 
 ##Sound Effects
+
+* 047: Change character on character selection screen.
+
+* 048: Catch a coin
+
+* 049: Catch a bomb
+
+* 050: Catch extra life
+
+* 051: Character collides against an enemy
+
+* 052: Marion shooting
+
+* 053: Yung Nang shoot
+
+* 054: Valnus shoot
+
+* 055: Tetsu shoot
+
+* 056: Ash shoot
+
+* 057: Stars shoots from Marion
+
+* 058: Swords shoots from Yung Nang
+
+* 059: Laser shoots from Valnus
+
+* 060: Missiles shoots from Tetsu
+
+* 061: Waves shoots from Ash
+
+* 062: Yung Nang special attack
+
+* 063: Tetsu Special attack
+
+* 064: Ash special attack
+
+* 065: Enemy receiving a shoot
+
+* 066: Explosion 1 
+
+* 067: Explosion 2
+
+* 068: Explosion 3
+
+* 069: Explosion 4
+
+* 070: Explosion 5
+
+* 071: Explosion 6
+
+* 072: Explosion 7
+
+* 073: Explosion 8
+
+* 074: Explosion 9
+
+* 075: Explosion 10
+
+* 076: Explosion 11
+
+* 077: Explosion 12
+
+* 078: Explosion 13
+
+* 079: Explosion 14
+
+* 080: Explosion 15
+
+* 081: Explosion 16
+
+* 082: Explosion 17
+
+* 083: Train chimney
+
+* 084: Train moving 1
+
+* 085: Train moving 2
+
+* 086: Train moving 3
+
+* 087: Train moving 4
+
+* 088: Train moving 5
+
+* 089: Roof of the train opening
+
+* 090: Robot moving 1  
+
+* 091: Robot moving 2
+
+* 092: Robot moving 3
+
+* 093: Robot moving 4
+
+* 094: Robot moving 5
+
+* 095: Electricity of robots
+
+* 096: Dragon's roar
+
+* 097: Atler's roar
+
+* 098: Charged shot
