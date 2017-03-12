@@ -44,7 +44,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	Directed shot
 
-        2 hit points
+    2 hit points
 
 	200 points
 
@@ -93,7 +93,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	unknown
 
-        400 points
+    400 points
 
 
 · Knight guardian
@@ -102,7 +102,7 @@ Note 4: final form of the bosses dies after 40 seconds, but u don’t get points
 
 	unknown
 
-        33000 points
+    33000 points
 
 
 ##Sea level:
