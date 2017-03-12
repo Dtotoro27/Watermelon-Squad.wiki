@@ -31,5 +31,6 @@ Due to the age of the game, we haven’t been able to find concept art.
 
 #Sprites
 In order to get the sprites of the game, we used the function of the Mame emulator that allows you to record videos of the game you are playing. Then with “VirtualDub” we could play this videos and frame by frame we made screenshots of the different sprites. Then with photoshop and Paint.net we could erase the background of the image and make our sprite sheets. 
+
 We collaborated with the other teams of Terrassa and Barcelona who made the same game, to get all the sprites of the game easier than if we had done it on our own.
 You can see all the sprite sheets by clicking on this link.
