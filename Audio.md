@@ -49,59 +49,59 @@ All the files have a number at the begginig. Here is a list of what is every fil
 
 * 019: Select Yuan Nang.
 
-* 20: Select Valnus.
+* 020: Select Valnus.
 
-* 21: Select Tetsu.
+* 021: Select Tetsu.
 
-* 22: Select Ash.
+* 022: Select Ash.
 
-* 23: Power up Marion.
+* 023: Power up Marion.
 
-* 24: Power up Yuan Nang.
+* 024: Power up Yuan Nang.
 
-* 25: Power up Valnus.
+* 025: Power up Valnus.
 
-* 26: Power up Tetsu.
+* 026: Power up Tetsu.
 
-* 27: Power up Ash.
+* 027: Power up Ash.
 
-* 28: Bomb Marion.
+* 028: Bomb Marion.
 
-* 29: Bomb Yuan Nang.
+* 029: Bomb Yuan Nang.
 
-* 30: Bomb Valnus.
+* 030: Bomb Valnus.
 
-* 31: Bomb Tetsu
+* 031: Bomb Tetsu
 
-* 32: Bomb Ash.
+* 032: Bomb Ash.
 
-* 33: Powerful shot Marion.
+* 033: Powerful shot Marion.
 
-* 34: Powerful shot Yuan Nang.
+* 034: Powerful shot Yuan Nang.
 
-* 35: Powerful shot Valnus.
+* 035: Powerful shot Valnus.
 
-* 36: Powerful shot Tetsu.
+* 036: Powerful shot Tetsu.
 
-* 37: Powerful shot Ash.
+* 037: Powerful shot Ash.
 
-* 38: Maximum power up Marion.
+* 038: Maximum power up Marion.
 
-* 39: Maximum power up Valnus.
+* 039: Maximum power up Valnus.
 
-* 40: Maximum power up Yuan Nang.
+* 040: Maximum power up Yuan Nang.
 
-* 41: Maximum power up Tetsu.
+* 041: Maximum power up Tetsu.
 
-* 42: Maximum power up Ash.
+* 042: Maximum power up Ash.
 
-* 43: Death Marion.
+* 043: Death Marion.
 
-* 44: Death Yuan Nang.
+* 044: Death Yuan Nang.
 
-* 45: Death Valnus.
+* 045: Death Valnus.
 
-* 46: Death Ash.
+* 046: Death Ash.
 
 ##Sound Effects
 
