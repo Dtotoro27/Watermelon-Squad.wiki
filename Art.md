@@ -1,17 +1,5 @@
 #Art Style
-Gunbird is a pixel-art game which follows the rules of the japan style. So not only uses the same drawing techniques (big eyes and head and small mouth) but also make some references to Japanese legends, such as the monkey king. 
-
-
-
-
- 
-
-
-
-
-
-
--	Yuan nang, the representation of the legend of the monkey king.
+Gunbird is a pixel-art game which follows the rules of the japan style. So not only uses the same drawing techniques (big eyes and head and small mouth) but also make some references to Japanese legends, such as the monkey king. (Yuan nang is the character that represents this legend of the monkey king)
 
 The game itself has a humoristic mood, creating very characteristic characters with unique aspect each other. To achieve this mood, they used saturated colors and the absence of blood, making it suitable for all kinds of public. 
 Even the story itself has its own sense of humor. In short, it is a game that doesn't take itself seriously. 
