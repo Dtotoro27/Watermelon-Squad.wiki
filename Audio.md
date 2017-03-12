@@ -2,6 +2,10 @@
 At the link below you will find all music, sound effects and voices in ogg and wav format.
 All the files have a number at the begginig. Here is a list of what is every file: 
 
+[OGG files](https://github.com/Dtotoro27/Watermelon-Squad/tree/master/Wiki/Audio/.ogg%20files)
+
+[WAV files](https://github.com/Dtotoro27/Watermelon-Squad/tree/master/Wiki/Audio/.wav%20files)
+
 ##Music
 
 * 001:Music of character selection.
