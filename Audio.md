@@ -6,39 +6,39 @@ All the files have a number at the begginig. Here is a list of what is every fil
 
 ##Music
 
-001:Music of character selection.
+-001:Music of character selection.
 
-002:Stage clear music.
+-002:Stage clear music.
 
-003:Jungle level music.
+-003:Jungle level music.
 
-004:Town level music.
+-004:Town level music.
 
-005:Coal mine level music.
+-005:Coal mine level music.
 
-006:Ruin level music.
+-006:Ruin level music.
 
-007:Ocean level music.
+-007:Ocean level music.
 
-008:Shrine level music.
+-008:Shrine level music.
 
-009:Final boss music.
+-009:Final boss music.
 
-010:Boss A music.
+-010:Boss A music.
 
-011:Boss B music.
+-011:Boss B music.
 
-012:Boss C (vs Majin) music.
+-012:Boss C (vs Majin) music.
 
-013:Ending A of characters.
+-013:Ending A of characters.
 
-014:Ending B of characters.
+-014:Ending B of characters.
 
-015:Ending C of characters.
+-015:Ending C of characters.
 
-016:Ending D of characters.
+-016:Ending D of characters.
 
-017:Music of highscores and name regist screen.*
+-017:Music of highscores and name regist screen.
 
 
 ##Voices
