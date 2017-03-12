@@ -45,7 +45,63 @@ All the files have a number at the begginig. Here is a list of what is every fil
 
 ##Voices
 
+* 018: Select Marion.
 
+* 019: Select Yuan Nang.
+
+* 20: Select Valnus.
+
+* 21: Select Tetsu.
+
+* 22: Select Ash.
+
+* 23: Power up Marion.
+
+* 24: Power up Yuan Nang.
+
+* 25: Power up Valnus.
+
+* 26: Power up Tetsu.
+
+* 27: Power up Ash.
+
+* 28: Bomb Marion.
+
+* 29: Bomb Yuan Nang.
+
+* 30: Bomb Valnus.
+
+* 31: Bomb Tetsu
+
+* 32: Bomb Ash.
+
+* 33: Powerful shot Marion.
+
+* 34: Powerful shot Yuan Nang.
+
+* 35: Powerful shot Valnus.
+
+* 36: Powerful shot Tetsu.
+
+* 37: Powerful shot Ash.
+
+* 38: Maximum power up Marion.
+
+* 39: Maximum power up Valnus.
+
+* 40: Maximum power up Yuan Nang.
+
+* 41: Maximum power up Tetsu.
+
+* 42: Maximum power up Ash.
+
+* 43: Death Marion.
+
+* 44: Death Yuan Nang.
+
+* 45: Death Valnus.
+
+* 46: Death Ash.
 
 ##Sound Effects
 
