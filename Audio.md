@@ -38,7 +38,7 @@ All the files have a number at the begginig. Here is a list of what is every fil
 
 016:Ending D of characters.
 
-017:Music of highscores and name regist screen.
+017:Music of highscores and name regist screen.*
 
 
 ##Voices
