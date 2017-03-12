@@ -917,6 +917,10 @@ Bombs charges – 2000 points
 
 #Gameplay
 
+The gameplay is basically shoot without stop and dodge all enemy shoots. In the game you can get some power ups that make your bullets stronger, so you do more damage; every character also has a special shot, that does a lot more damage and blocks enemy bullets. 
+There are one boss at the end of each level what you have to defeat to pass to the next stage. If after forty seconds you have not kill the boss, it will scape, letting you to pass the level, but you won’t get any point. So you can pass all levels without killing any enemy or boss (excepting the final stage)
+The objective of the game is to aim the highest score and defeat the final boss. The game has two endings for each character.
+But when you finish all the game in a low difficult it restarts another time from level one,  until you defeat the final boss in extreme mode. The difficulty of the game is progressive, increasing in every level.
 
 
 #Controls
